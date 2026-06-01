@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "duonews"
+version = "1.0.0"
+description = "DuoNews — 独立每日新闻智能体，从搜索到日报到飞书推送"
+requires-python = ">=3.11"
+dependencies = [
+    "numpy>=1.24",
+    "requests>=2.28",
+]
+
+[project.optional-dependencies]
+embedding = ["sentence-transformers>=2.0", "modelscope"]
+ner = ["spacy>=3.0"]
+
+[project.scripts]
+duonews = "duonews.__main__:main"
+
+[tool.setuptools]
+packages = ["duonews"]
+
+[tool.setuptools.package-dir]
+duonews = "."
