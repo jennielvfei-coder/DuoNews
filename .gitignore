@@ -1,0 +1,26 @@
+# Bytecode
+__pycache__/
+*.pyc
+*.pyo
+
+# Distribution
+duonews.egg-info/
+dist/
+build/
+*.egg
+
+# Runtime data
+state.db
+.bandit_plan.json
+.bandit_state.json
+.constraint_cache.json
+.daily_brief.md
+.feishu_doc_cache.json
+
+# Virtual env
+venv/
+.venv/
+
+# IDE
+.vscode/
+.idea/
